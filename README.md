@@ -38,7 +38,11 @@ App Store'da yok, yalnızca GitHub'da.
 
 Tarayıcıdan çıkmadan sor, sohbet et. Aramalarını da doğrudan asistana gönderebilirsin.
 
-🧑‍💻 Geliştiriciler İçin Konsol ve betik (script) paneli Yerel sunucu desteği (http://192.168…) 📲 Kurulum Adım Yapman gereken 1 Releases sayfasından .ipa dosyasını indir 2 AltStore, SideStore veya Sideloadly ile cihazına yükle 3 İstenirse Ayarlar › Genel › VPN ve Aygıt Yönetimi bölümünden profile güven 4 İstenirse Geliştirici Modu'nu aç 
+🧑‍💻 Geliştiriciler İçin Konsol ve betik (script) paneli Yerel sunucu desteği (http://192.168…) 📲 Kurulum Adım Yapman gereken 
+1. Releases sayfasından .ipa dosyasını indir
+2. AltStore, SideStore veya Sideloadly ile cihazına yükle
+3. İstenirse Ayarlar › Genel › VPN ve Aygıt Yönetimi bölümünden profile güven
+4. İstenirse Geliştirici Modu'nu aç 
 
 [!NOTE] Ücretsiz Apple hesabıyla yüklenen uygulamaların imzasını 7 günde bir yenilemen gerekir.
 
